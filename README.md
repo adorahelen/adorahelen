@@ -4,6 +4,8 @@ SIEM · SOAR · EDR professionally — and the same four layers on one home serv
 
 `Python` `C++` · detection engineering · on-prem LLM · digital forensics
 
+Master's program, Korea University (from March 2027)
+
 CISC-W'25 first author (paper #328) · KISTI Director's Award (Excellent Paper) — Threads app forensics · JLPT N1
 
 → **[The systems, and what measuring them showed](https://adorahelen.github.io/work/)**
