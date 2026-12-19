@@ -1,3 +1,5 @@
+[한국어 소개 →](https://adorahelen.github.io/ko/)
+
 **I build security monitoring systems, then rebuild them from scratch to find out where they break.**
 
 SIEM · SOAR · EDR professionally — and the same four layers on one home server: 10 containers, exactly 1 exposed port, a 6-stage automated response chain, 697 ATT&CK techniques mapped (measured May 2026). Written up with the limits, not just the features.
