@@ -1,10 +1,10 @@
 **I build security monitoring systems, then rebuild them from scratch to find out where they break.**
 
-SIEM · SOAR · EDR professionally — and the same four layers on one home server: 10 containers, exactly 1 exposed port, a 6-stage automated response chain, 697 ATT&CK techniques mapped. Written up with the limits, not just the features.
+SIEM · SOAR · EDR professionally — and the same four layers on one home server: 10 containers, exactly 1 exposed port, a 6-stage automated response chain, 697 ATT&CK techniques mapped (measured May 2026). Written up with the limits, not just the features.
 
-`Go` `Python` `C++` · detection engineering · on-prem LLM · digital forensics
+`Python` `C++` · detection engineering · on-prem LLM · digital forensics
 
-CISC-W'25 first author (paper #328) · KISTI Director's Award — Threads app forensics · JLPT N1
+CISC-W'25 first author (paper #328) · KISTI Director's Award (Excellent Paper) — Threads app forensics · JLPT N1
 
 → **[The systems, and what measuring them showed](https://adorahelen.github.io/work/)**
 
