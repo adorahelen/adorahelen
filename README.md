@@ -4,10 +4,11 @@ SIEM · SOAR · EDR professionally — and the same four layers on one home serv
 
 `Python` `C++` · detection engineering · on-prem LLM · digital forensics
 
-Master's program, Korea University (from March 2027)
+Master's program, Korea University (from March 2027)<br>
+Researching prompt injection that reaches SOC LLMs through logs
 
 CISC-W'25 first author (paper #328) · KISTI Director's Award (Excellent Paper) — Threads app forensics · JLPT N1
 
-→ **[The systems, and what measuring them showed](https://adorahelen.github.io/work/)**
+→ **[The systems, and what measuring them showed](https://adorahelen.github.io/work/)** · **[Portfolio (PDF, Korean)](https://adorahelen.github.io/portfolio/kangmin-kim-portfolio-ko.pdf)**
 
-Pinned below are the public editions. The rest are private — ask and I'll grant access.
+Public code: **[siem-trinity-public](https://github.com/adorahelen/siem-trinity-public)**. The rest are private — ask and I'll grant access.
